@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Shantia Shirvani
 
-<!--
-**shantiya123/shantiya123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer at Sharif University of Technology.
 
-Here are some ideas to get you started:
+I build backend systems with a focus on:
+- API design
+- Database architecture
+- Clean and maintainable code
+- Production workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+Python • Django • Django REST Framework  
+Java • PostgreSQL • SQL  
+Git • Docker • Deployment
+
+## Projects
+
+### Penguin
+Backend messaging system built with Django and PostgreSQL.
+
+### Forum API
+REST API backend focused on authentication, permissions and database design.
+
+### Java CLI Application
+Object-oriented Java project exploring modular architecture and reflection.
+
+## Currently Learning
+
+- Docker & Deployment
+- Backend production workflows
+- Software architecture
